@@ -1,1 +1,0 @@
-// Lecture is theoretical!
