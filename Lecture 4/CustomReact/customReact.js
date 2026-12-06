@@ -1,14 +1,12 @@
+function customRender(container, reactElement){
+    // hardcoded way!
+    // const element = document.createElement(reactElement.type)
+    // element.innerText = reactElement.children
+    // element.setAttribute("href", reactElement.props.href)
+    // element.setAttribute("target", reactElement.props.target)
+    // container.appendChild(element)
 
-function customRender(mainContainer, reactElement){
-    /*
-    HARD CODED
-    const element = document.createElement(reactElement.type)
-    element.innerText = reactElement.children
-    element.setAttribute("href", reactElement.props.href)
-    element.setAttribute("target", reactElement.props.target)
-    mainContainer.appendChild(element)
-    */
-
+    // looping
     const element = document.createElement(reactElement.type)
     element.innerText = reactElement.children
 
@@ -16,19 +14,19 @@ function customRender(mainContainer, reactElement){
         element.setAttribute(key, reactElement.props[key])
     }
 
-    mainContainer.appendChild(element)
-
+    container.appendChild(element)
 }
 
+
+const container = document.querySelector("#root")
+console.log(container)
 const reactElement = {
     type : 'a',
     props : {
         href : "https://google.com",
-        target : "_blank"
+        target : "_blank",
     },
-    children: "Click me to visit google!!"
+    children : "click to visit google!!"
 }
 
-
-const mainContainer = document.querySelector("#root")
-customRender(mainContainer, reactElement)
+customRender(container, reactElement)

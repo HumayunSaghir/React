@@ -3,8 +3,8 @@ function App() {
 
   return (
     <>
-    <h1>Hello! My name is Humayun.</h1>
-    <Uni/>
+      <h1>Hello! My name is Humayun.</h1>
+      <Uni/>
     </>
   )
 }
