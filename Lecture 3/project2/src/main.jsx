@@ -25,16 +25,17 @@ const anotherElement = (
 )
 
 const anotherUser = "humayun"
+
 const thirdElement = React.createElement(
     "a",
     {
         href:"https://google.com",
         target:"_blank",
     },
-    "Google",
-    anotherUser,
+    "Google"
 )
 
+// render can accept component and function that returns JSX with its syntax.
 createRoot(document.getElementById('root')).render(
 
     thirdElement
